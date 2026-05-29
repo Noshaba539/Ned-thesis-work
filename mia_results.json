@@ -1,0 +1,6 @@
+{
+  "confidence_auc_before": 0.49613772000000006,
+  "confidence_auc_after": 0.50410388,
+  "loss_auc": 0.44470266,
+  "privacy_improvement": -0.007966159999999889
+}

@@ -1,0 +1,24 @@
+{
+  "forget_accuracy_before": 0.99,
+  "forget_accuracy_after": 0.993,
+  "retain_accuracy_before": 0.9660677966101695,
+  "retain_accuracy_after": 0.9792372881355932,
+  "UE": 0.0,
+  "RT": 0.9868305084745763,
+  "UL": 0.0,
+  "shard_accuracies_before": [
+    0.9664,
+    0.9602
+  ],
+  "shard_accuracies_after": [
+    0.979,
+    0.9754
+  ],
+  "aggregated_accuracy_after": 0.9786,
+  "privacy": {
+    "mia_accuracy": 0.506,
+    "mia_auc": 0.474703,
+    "mia_threshold": 0.92
+  },
+  "aggregated_accuracy_before": 0.9675
+}

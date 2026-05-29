@@ -1,0 +1,14 @@
+{
+  "forget_label": 0,
+  "forget_set_size": 1000,
+  "retain_set_size": 59000,
+  "forget_acc_before": 0.989,
+  "forget_acc_after": 0.983,
+  "retain_acc_before": 0.966271186440678,
+  "retain_acc_after": 0.995457627118644,
+  "test_acc_before": 0.9698,
+  "test_acc_after": 0.9869,
+  "UE": 0.006000000000000005,
+  "RT": 0.995457627118644,
+  "UL": 0.005999994000006005
+}
